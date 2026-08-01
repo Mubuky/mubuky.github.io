@@ -16,7 +16,8 @@
   min-width: 0;
   padding: 0.22rem 0.35rem;
   border-radius: 6px;
-  transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease, opacity 0.18s ease,
+              transform 0.26s cubic-bezier(0.4, 0, 0.2, 1);
 
   &:hover {
     background: rgba(82, 123, 189, 0.06);
@@ -98,8 +99,25 @@
   transition: transform 0.2s ease;
 }
 
-.js .news-list:not(.is-expanded) .news-item:nth-child(n + 4) {
+.js .news-list:not(.is-animated) .news-item:nth-child(n + 4) {
   display: none;
+}
+
+.js .news-list.is-animated {
+  overflow: hidden;
+  transition: height 0.26s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.js .news-list.is-animated .news-item:nth-child(n + 4) {
+  opacity: 0;
+  transform: translateY(-0.25rem);
+  pointer-events: none;
+}
+
+.js .news-list.is-animated.is-expanded .news-item:nth-child(n + 4) {
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
 }
 
 .js .news-toggle {
@@ -132,6 +150,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .js .news-list.is-animated,
   .news-item,
   .news-toggle__icon {
     transition: none;
