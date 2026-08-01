@@ -46,6 +46,7 @@
     align-items: center;
     flex-direction: row;
     flex-wrap: wrap;
+    min-width: 0;
     border-bottom: 1px #efefef solid;
     padding: 0 0 2em 0;
     
@@ -54,8 +55,19 @@
         justify-content: center;
         display: flex;
         width: 100%;
+        min-width: 0;
+        max-width: 100%;
         order: 2;
+
+        > div {
+            width: 100%;
+            max-width: 400px;
+        }
+
         img {
+            display: block;
+            width: 100%;
+            height: auto;
             max-width: 400px;
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
@@ -63,7 +75,9 @@
     }
     
     .paper-box-text{
+        min-width: 0;
         max-width: 100%;
+        overflow-wrap: anywhere;
         order: 1;
     }
     
