@@ -18,7 +18,7 @@
   <div class="paper-box-image">
     <div>
       <div class="badge">arXiv 2026</div>
-      <a href="https://arxiv.org/abs/2603.14473"><img src="images/paper/arxiv_aicanlearn.png" alt="AI Can Learn Scientific Taste" width="1920" height="1049" loading="lazy" decoding="async"></a>
+      <a href="https://arxiv.org/abs/2603.14473"><img src="images/paper/arxiv_aicanlearn.webp" alt="AI Can Learn Scientific Taste" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="reinforcement-learning">Reinforcement Learning</button></li>
@@ -45,7 +45,7 @@
   <div class="paper-box-image">
     <div>
       <div class="badge">ACL (Findings) 2025</div>
-      <a href="https://arxiv.org/abs/2507.23440"><img src="images/paper/acl25_self-foveate.png" alt="Self-Foveate" width="1920" height="1049" loading="lazy" decoding="async"></a>
+      <a href="https://arxiv.org/abs/2507.23440"><img src="images/paper/acl25_self-foveate.webp" alt="Self-Foveate" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="data-synthesis">Data Synthesis</button></li>
@@ -72,7 +72,7 @@
   <div class="paper-box-image">
     <div>
       <div class="badge">CVPR 2026</div>
-      <a href="https://arxiv.org/abs/2511.04570"><img src="images/paper/arxiv_thinkingwithvideo.png" alt="Thinking with Video" width="1920" height="1049" loading="lazy" decoding="async"></a>
+      <a href="https://arxiv.org/abs/2511.04570"><img src="images/paper/arxiv_thinkingwithvideo.webp" alt="Thinking with Video" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="multimodal">Multimodal</button></li>
@@ -100,7 +100,7 @@
   <div class="paper-box-image">
     <div>
       <div class="badge">arXiv 2026</div>
-      <a href="https://arxiv.org/abs/2601.03537"><img src="images/paper/arxiv_star-s.png" alt="STAR-S" width="1920" height="1049" loading="lazy" decoding="async"></a>
+      <a href="https://arxiv.org/abs/2601.03537"><img src="images/paper/arxiv_star-s.webp" alt="STAR-S" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="llm-safety">LLM Safety</button></li>
