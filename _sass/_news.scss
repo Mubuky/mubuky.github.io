@@ -59,11 +59,20 @@
   }
 }
 
+.news-actions {
+  display: grid;
+  grid-template-columns: 4.85rem minmax(0, 1fr);
+  gap: 0.55rem;
+  margin: 0.2rem 0.35rem 0;
+}
+
 .news-toggle {
   display: none;
+  grid-column: 2;
+  justify-self: start;
   align-items: center;
   gap: 0.4rem;
-  margin: 0.35rem 0 0 5.4rem;
+  margin: 0;
   padding: 0;
   color: #345f9f;
   font-family: $sans-serif;
@@ -114,8 +123,11 @@
     font-size: 0.7rem;
   }
 
-  .news-toggle {
-    margin-left: 4.9rem;
+  .news-actions {
+    grid-template-columns: 4.5rem minmax(0, 1fr);
+    gap: 0.4rem;
+    margin-right: 0;
+    margin-left: 0;
   }
 }
 

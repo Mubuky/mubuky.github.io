@@ -15,8 +15,10 @@
 </div>
 
 {% if site.data.news.size > 3 %}
-<button class="news-toggle" type="button" data-news-toggle aria-controls="news-list" aria-expanded="false">
-  <span class="news-toggle__label">Show more news</span>
-  <span class="news-toggle__icon" aria-hidden="true"></span>
-</button>
+<div class="news-actions">
+  <button class="news-toggle" type="button" data-news-toggle aria-controls="news-list" aria-expanded="false">
+    <span class="news-toggle__label">Show more news</span>
+    <span class="news-toggle__icon" aria-hidden="true"></span>
+  </button>
+</div>
 {% endif %}
