@@ -21,7 +21,7 @@
 
     <div class="site-footer__meta">
       <p>&copy; {{ 'now' | date: "%Y" }} {{ site.author.name }}. Powered by <a href="https://github.com/Mubuky/ScholarPages" target="_blank" rel="noopener noreferrer">ScholarPages</a>.</p>
-      <p><a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">津ICP备2023005601号-1</a> <span>All rights reserved.</span></p>
+      <p>Last updated: <time datetime="{{ site.time | date_to_xmlschema }}">{{ site.time | date: "%B %-d, %Y" }}</time>.<br><a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">津ICP备2023005601号-1</a> <span>All rights reserved.</span></p>
     </div>
   </footer>
 </div>
