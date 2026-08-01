@@ -3,6 +3,8 @@
    ========================================================================== */
 
 .page__footer {
+  --footer-reveal-mask: linear-gradient(180deg, transparent 0%, #000 24%, #000 100%);
+
   position: relative;
   isolation: isolate;
   width: 100%;
@@ -10,7 +12,7 @@
   padding: 0;
   overflow: hidden;
   color: rgba(#fff, 0.82);
-  background: #020914;
+  background: linear-gradient(180deg, transparent 0%, rgba(#020914, 0.72) 24%, #020914 48%);
   border-top: 0;
 
   &::before {
@@ -21,6 +23,8 @@
     background:
       linear-gradient(90deg, rgba(#020914, 0.72), rgba(#020914, 0.12) 54%, rgba(#020914, 0.4)),
       linear-gradient(180deg, rgba(#020914, 0.12), rgba(#020914, 0.46) 62%, rgba(#020914, 0.96));
+    -webkit-mask-image: var(--footer-reveal-mask);
+    mask-image: var(--footer-reveal-mask);
     pointer-events: none;
   }
 
@@ -33,6 +37,8 @@
   position: absolute;
   z-index: 0;
   inset: 0;
+  -webkit-mask-image: var(--footer-reveal-mask);
+  mask-image: var(--footer-reveal-mask);
 
   img {
     display: block;
