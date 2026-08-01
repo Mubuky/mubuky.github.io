@@ -49,18 +49,28 @@
     const toggle = document.querySelector(`[aria-controls="${authors.id}"]`);
     if (!toggle) return;
 
+    const wrap = authors.closest(".paper-authors-wrap");
+    const label = toggle.querySelector(".paper-authors-toggle__label");
     const expanded = toggle.getAttribute("aria-expanded") === "true";
-    authors.classList.remove("is-expanded");
-    authors.classList.add("is-collapsible");
-    const overflows = authors.scrollHeight > authors.clientHeight + 1;
+    wrap.classList.remove("has-author-toggle");
+    authors.classList.remove("is-collapsible", "is-expanded");
+    authors.style.removeProperty("--paper-authors-expanded-height");
+    const lineHeight = Number.parseFloat(window.getComputedStyle(authors).lineHeight);
+    const overflows = authors.scrollHeight > lineHeight + 1;
 
     if (!overflows) {
-      authors.classList.remove("is-collapsible");
+      toggle.setAttribute("aria-expanded", "false");
+      if (label) label.textContent = "Show all authors";
       toggle.hidden = true;
       return;
     }
 
+    wrap.classList.add("has-author-toggle");
+    authors.classList.add("is-collapsible");
     authors.classList.toggle("is-expanded", expanded);
+    const contentHeight = authors.scrollHeight;
+    authors.style.setProperty("--paper-authors-expanded-height", `${contentHeight}px`);
+    if (label) label.textContent = expanded ? "Hide authors" : "Show all authors";
     toggle.hidden = false;
   }
 
@@ -70,6 +80,7 @@
 
     toggle.addEventListener("click", () => {
       const expanded = toggle.getAttribute("aria-expanded") === "true";
+      authors.style.setProperty("--paper-authors-expanded-height", `${authors.scrollHeight}px`);
       toggle.setAttribute("aria-expanded", String(!expanded));
       authors.classList.toggle("is-expanded", !expanded);
       toggle.querySelector(".paper-authors-toggle__label").textContent = expanded
@@ -83,6 +94,10 @@
     window.cancelAnimationFrame(resizeFrame);
     resizeFrame = window.requestAnimationFrame(() => authorBlocks.forEach(updateAuthorBlock));
   }, { passive: true });
+
+  if (document.fonts) {
+    document.fonts.ready.then(() => authorBlocks.forEach(updateAuthorBlock));
+  }
 
   authorBlocks.forEach(updateAuthorBlock);
   setFilter("all");
