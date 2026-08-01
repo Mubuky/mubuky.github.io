@@ -2,7 +2,7 @@
 
 # Publications
 
-<p class="publication-legend"><sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Project lead</p>
+<p class="publication-legend"><span><sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Project lead</span> <span>The leading papers are <mark>highlighted</mark>.</span></p>
 
 <div class="publication-filter" role="group" aria-label="Filter publications by research topic">
   <button class="publication-filter__button is-active" type="button" data-publication-filter="all" aria-pressed="true">All <span class="publication-filter__count" aria-hidden="true"></span></button>
@@ -14,18 +14,18 @@
 
 <p id="publication-filter-status" class="screen-reader-text" aria-live="polite"></p>
 
-<article class="paper-box" data-paper-tags="reinforcement-learning">
+<article class="paper-box paper-box--leading" data-paper-tags="reinforcement-learning">
   <div class="paper-box-image">
     <div>
       <div class="badge">arXiv 2026</div>
       <a href="https://arxiv.org/abs/2603.14473"><img src="images/paper/arxiv_aicanlearn.png" alt="AI Can Learn Scientific Taste" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
-  </div>
-  <div class="paper-box-text">
-    <h3 class="paper-title"><a href="https://arxiv.org/abs/2603.14473">AI Can Learn Scientific Taste</a></h3>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="reinforcement-learning">Reinforcement Learning</button></li>
     </ul>
+  </div>
+  <div class="paper-box-text">
+    <h3 class="paper-title"><a href="https://arxiv.org/abs/2603.14473">AI Can Learn Scientific Taste</a></h3>
     <div class="paper-authors-wrap">
       <p class="paper-authors" id="paper-authors-aicanlearn"><span class="paper-authors__muted">Jingqi Tong<sup>*</sup>, </span><strong>Mingzhe Li</strong><sup>*</sup><span class="paper-authors__muted">, Hangcheng Li<sup>*</sup>, Yongzhuo Yang, Yurong Mou, Weijie Ma, Zhiheng Xi, Hongji Chen, Xiaoran Liu, Qinyuan Cheng, Ming Zhang, Qiguang Chen, Weifeng Ge, Qipeng Guo, Tianlei Ying, Tianxiang Sun, Yining Zheng, Xinchi Chen, Jun Zhao, Ning Ding, Xuanjing Huang, Yugang Jiang, Xipeng Qiu</span>.</p>
       <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-aicanlearn" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
@@ -47,12 +47,12 @@
       <div class="badge">ACL (Findings) 2025</div>
       <a href="https://arxiv.org/abs/2507.23440"><img src="images/paper/acl25_self-foveate.png" alt="Self-Foveate" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
-  </div>
-  <div class="paper-box-text">
-    <h3 class="paper-title"><a href="https://arxiv.org/abs/2507.23440">Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation</a></h3>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="data-synthesis">Data Synthesis</button></li>
     </ul>
+  </div>
+  <div class="paper-box-text">
+    <h3 class="paper-title"><a href="https://arxiv.org/abs/2507.23440">Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation</a></h3>
     <div class="paper-authors-wrap">
       <p class="paper-authors" id="paper-authors-self-foveate"><strong>Mingzhe Li</strong><sup>†</sup><span class="paper-authors__muted">, Xin Lu, Yanyan Zhao</span>.</p>
       <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-self-foveate" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
@@ -74,12 +74,12 @@
       <div class="badge">CVPR 2026</div>
       <a href="https://arxiv.org/abs/2511.04570"><img src="images/paper/arxiv_thinkingwithvideo.png" alt="Thinking with Video" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
-  </div>
-  <div class="paper-box-text">
-    <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.04570">Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm</a></h3>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="multimodal">Multimodal</button></li>
     </ul>
+  </div>
+  <div class="paper-box-text">
+    <h3 class="paper-title"><a href="https://arxiv.org/abs/2511.04570">Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm</a></h3>
     <div class="paper-authors-wrap">
       <p class="paper-authors" id="paper-authors-thinking-video"><span class="paper-authors__muted">Jingqi Tong<sup>*</sup>, Yurong Mou<sup>*</sup>, Hangcheng Li<sup>*</sup>, </span><strong>Mingzhe Li</strong><sup>*</sup><span class="paper-authors__muted">, Yongzhuo Yang<sup>*</sup>, Ming Zhang, Qiguang Chen, Tianyi Liang, Xiaomeng Hu, Yining Zheng, Xinchi Chen, Jun Zhao, Xuanjing Huang, Xipeng Qiu</span>.</p>
       <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-thinking-video" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
@@ -102,12 +102,12 @@
       <div class="badge">arXiv 2026</div>
       <a href="https://arxiv.org/abs/2601.03537"><img src="images/paper/arxiv_star-s.png" alt="STAR-S" width="1920" height="1049" loading="lazy" decoding="async"></a>
     </div>
-  </div>
-  <div class="paper-box-text">
-    <h3 class="paper-title"><a href="https://arxiv.org/abs/2601.03537">STAR-S: Improving Safety Alignment through Self-Taught Reasoning on Safety Rules</a></h3>
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="llm-safety">LLM Safety</button></li>
     </ul>
+  </div>
+  <div class="paper-box-text">
+    <h3 class="paper-title"><a href="https://arxiv.org/abs/2601.03537">STAR-S: Improving Safety Alignment through Self-Taught Reasoning on Safety Rules</a></h3>
     <div class="paper-authors-wrap">
       <p class="paper-authors" id="paper-authors-star-s"><span class="paper-authors__muted">Di Wu, Yanyan Zhao, Xin Lu, </span><strong>Mingzhe Li</strong><span class="paper-authors__muted">, Bing Qin</span>.</p>
       <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-star-s" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>

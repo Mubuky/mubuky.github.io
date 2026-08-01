@@ -3,9 +3,18 @@
    ========================================================================== */
 
 .publication-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
   margin: 0 0 0.85rem;
   color: $gray;
   font-size: $type-size-6;
+
+  mark {
+    padding: 0.05em 0.2em;
+    color: inherit;
+    background: #fffee0;
+  }
 }
 
 .publication-filter {
@@ -84,6 +93,8 @@
 }
 
 .paper-box {
+  --paper-card-background: #fff;
+
   display: flex;
   align-items: flex-start;
   flex-direction: row;
@@ -94,7 +105,7 @@
   padding: 1rem;
   border: 1px solid rgba(82, 123, 189, 0.16);
   border-radius: 10px;
-  background: #fff;
+  background: var(--paper-card-background);
   box-shadow: 0 3px 16px rgba(34, 75, 141, 0.05);
   transition: border-color 0.2s ease, box-shadow 0.2s ease,
               transform 0.2s ease;
@@ -110,8 +121,21 @@
   }
 }
 
+.paper-box--leading {
+  --paper-card-background: #fffee0;
+
+  border-color: rgba(196, 156, 32, 0.32);
+  box-shadow: 0 4px 18px rgba(152, 116, 9, 0.09);
+
+  &:hover {
+    border-color: rgba(196, 156, 32, 0.52);
+    box-shadow: 0 8px 24px rgba(152, 116, 9, 0.14);
+  }
+}
+
 .paper-box-image {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   width: 100%;
   min-width: 0;
@@ -155,7 +179,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
-  margin: 0 0 0.65rem;
+  margin: 0.65rem 0 0;
   padding: 0;
   list-style: none;
 }
@@ -202,7 +226,7 @@
   margin: 0;
   padding: 0 0 0 0.75rem;
   border: 0;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0), #fff 0.7rem);
+  background: linear-gradient(90deg, transparent, var(--paper-card-background) 0.7rem);
   color: #345f9f;
   font-family: $sans-serif;
   font-size: 0.82rem;
