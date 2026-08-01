@@ -1,6 +1,22 @@
 <span class='anchor' id='-news'></span>
 
 # News
-- ***2026.03***: 🎉 One paper "Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm" is accepted by **CVPR 2026**.
-- ***2025.08***: 🔥 Started my internship at **Shanghai Innovation Institute**.
-- ***2025.03***: 🎉 One paper "Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation" is accepted by **Findings of ACL 2025**.
+
+<div class="news-list" id="news-list">
+{% for item in site.data.news %}
+  <article class="news-item">
+    <time class="news-date" datetime="{{ item.datetime }}">{{ item.date }}</time>
+    <div class="news-item__body">
+      <span class="news-item__icon" aria-hidden="true">{{ item.icon }}</span>
+      <div class="news-item__content">{{ item.content | markdownify }}</div>
+    </div>
+  </article>
+{% endfor %}
+</div>
+
+{% if site.data.news.size > 3 %}
+<button class="news-toggle" type="button" data-news-toggle aria-controls="news-list" aria-expanded="false">
+  <span class="news-toggle__label">Show more news</span>
+  <span class="news-toggle__icon" aria-hidden="true"></span>
+</button>
+{% endif %}

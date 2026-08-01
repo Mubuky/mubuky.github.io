@@ -1,0 +1,23 @@
+- date: "2026.03"
+  datetime: "2026-03"
+  icon: "🏆"
+  content: >-
+    We released [**AI Can Learn Scientific Taste**](https://arxiv.org/abs/2603.14473), which ranked **#1 on the Hugging Face Daily Papers monthly leaderboard**.
+
+- date: "2026.03"
+  datetime: "2026-03"
+  icon: "🎉"
+  content: >-
+    One paper "Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm" is accepted by **CVPR 2026**.
+
+- date: "2025.08"
+  datetime: "2025-08"
+  icon: "🔥"
+  content: >-
+    Started my internship at **Shanghai Innovation Institute**.
+
+- date: "2025.03"
+  datetime: "2025-03"
+  icon: "🎉"
+  content: >-
+    One paper "Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation" is accepted by **Findings of ACL 2025**.
