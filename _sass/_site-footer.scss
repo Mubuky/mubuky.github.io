@@ -3,7 +3,17 @@
    ========================================================================== */
 
 .page__footer {
-  --footer-reveal-mask: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.12) 8%, #000 46%, #000 100%);
+  --footer-reveal-mask: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(0, 0, 0, 0.08) 8%,
+    rgba(0, 0, 0, 0.28) 22%,
+    rgba(0, 0, 0, 0.58) 42%,
+    rgba(0, 0, 0, 0.82) 65%,
+    rgba(0, 0, 0, 0.95) 82%,
+    #000 100%
+  );
+  --footer-scrim-mask: linear-gradient(180deg, transparent 0%, #000 42%, #000 100%);
 
   position: relative;
   isolation: isolate;
@@ -12,7 +22,16 @@
   padding: 0;
   overflow: hidden;
   color: rgba(#fff, 0.82);
-  background: linear-gradient(180deg, transparent 0%, rgba(#020914, 0.18) 12%, rgba(#020914, 0.72) 46%, #020914 78%);
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(#020914, 0.08) 8%,
+    rgba(#020914, 0.28) 22%,
+    rgba(#020914, 0.58) 42%,
+    rgba(#020914, 0.82) 65%,
+    rgba(#020914, 0.95) 82%,
+    #020914 100%
+  );
   border-top: 0;
 
   &::before {
@@ -23,8 +42,8 @@
     background:
       linear-gradient(90deg, rgba(#020914, 0.72), rgba(#020914, 0.12) 54%, rgba(#020914, 0.4)),
       linear-gradient(180deg, rgba(#020914, 0.12), rgba(#020914, 0.46) 62%, rgba(#020914, 0.96));
-    -webkit-mask-image: var(--footer-reveal-mask);
-    mask-image: var(--footer-reveal-mask);
+    -webkit-mask-image: var(--footer-scrim-mask);
+    mask-image: var(--footer-scrim-mask);
     pointer-events: none;
   }
 
@@ -55,7 +74,7 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  min-height: 28rem;
+  min-height: 34rem;
   max-width: $x-large;
   margin: 0 auto;
   padding: clamp(3.5rem, 8vw, 6.5rem) clamp(1.25rem, 4vw, 3rem) 1.25rem;
@@ -132,13 +151,9 @@
 }
 
 @include breakpoint(max-width $small) {
-  .page__footer {
-    --footer-reveal-mask: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.16) 6%, #000 38%, #000 100%);
-  }
-
   .page__footer .site-footer {
-    min-height: 25rem;
-    padding-top: 3.5rem;
+    min-height: 29rem;
+    padding-top: 4.5rem;
   }
 
   .site-footer__media img {
