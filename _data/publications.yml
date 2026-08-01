@@ -54,9 +54,9 @@ papers:
         alt: Code Stars
     highlights:
       - >-
-        Introduces <strong>Reinforcement Learning from Community Feedback (RLCF)</strong>, leveraging large-scale citation data as training signals for scientific evaluation.
+        Introduces <strong>Reinforcement Learning from Community Feedback (RLCF)</strong>, using 720K field- and time-matched citation pairs to learn community preferences for high-impact research.
       - >-
-        Develops <strong>Scientific Judge</strong> (trained on 700K paper pairs) and <strong>Scientific Thinker</strong> for generating high-impact research proposals.
+        Trains <strong>Scientific Judge</strong> and <strong>Scientific Thinker</strong> for impact assessment and ideation; the 30B judge reaches 82.7% accuracy, while the thinker outperforms baselines on idea potential.
 
   - id: self-foveate
     title: "Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation"
@@ -81,11 +81,9 @@ papers:
         alt: Code Stars
     highlights:
       - >-
-        Proposes an automated <strong>LLM-driven framework</strong> named Self-Foveate for instruction synthesis from unsupervised text.
+        Introduces <strong>Self-Foveate</strong>, a “Micro-Scatter-Macro” pipeline that extracts fine-grained details, cross-region relations, and holistic patterns from unsupervised text.
       - >-
-        Introduces a <strong>“Micro-Scatter-Macro” multi-level foveation</strong> methodology guiding LLMs to extract fine-grained and diverse information.
-      - >-
-        Demonstrates <strong>superior performance</strong> across multiple unsupervised corpora and model architectures.
+        Adds <strong>iterative re-synthesis</strong> to improve source fidelity; experiments across multiple corpora and model architectures show gains in instruction diversity, difficulty, and downstream performance.
 
   - id: thinking-with-video
     title: "Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm"
@@ -128,11 +126,9 @@ papers:
         alt: Code Stars
     highlights:
       - >-
-        Introduces <strong>“Thinking with Video”</strong>, a new paradigm unifying visual and textual reasoning through video generation models.
+        Proposes <strong>“Thinking with Video”</strong> and <strong>VideoThinkBench</strong>, using generated video frames as a shared medium for dynamic visual and text-centric multimodal reasoning.
       - >-
-        Develops <strong>VideoThinkBench</strong>, a reasoning benchmark for video generation models covering both vision-centric and text-centric tasks.
-      - >-
-        Demonstrates that Sora-2 <strong>surpasses SOTA VLMs</strong> on several tasks.
+        Shows Sora-2 is competitive with leading VLMs on visual tasks and reaches <strong>92.0% on MATH</strong> and <strong>69.2% on MMMU</strong>; few-shot learning and self-consistency further improve reasoning.
 
   - id: star-s
     title: "STAR-S: Improving Safety Alignment through Self-Taught Reasoning on Safety Rules"
@@ -158,8 +154,6 @@ papers:
         alt: Code Stars
     highlights:
       - >-
-        Proposes <strong>STAR-S</strong> (Self-TAught Reasoning based on Safety rules), a framework that integrates safety rule reasoning learning into a self-taught loop.
+        Proposes <strong>STAR-S</strong>, an iterative self-taught loop that elicits safety-rule reasoning, repairs failures through guided reflection, and fine-tunes on the resulting traces.
       - >-
-        Introduces a <strong>synergistic cycle</strong> where models reason and reflect on safety rules, then use fine-tuning to enhance safety reasoning capabilities.
-      - >-
-        Demonstrates <strong>superior defense against jailbreak attacks</strong> compared to baseline models through iterative improvement of safety rule understanding.
+        Across six jailbreak and two over-refusal benchmarks, STAR-S <strong>outperforms safety-alignment baselines</strong> while balancing over-refusal and preserving general capabilities.
