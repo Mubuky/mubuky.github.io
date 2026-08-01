@@ -83,7 +83,7 @@ papers:
       - >-
         Introduces <strong>Self-Foveate</strong>, a “Micro-Scatter-Macro” pipeline that extracts fine-grained details, cross-region relations, and holistic patterns from unsupervised text.
       - >-
-        Adds <strong>iterative re-synthesis</strong> to improve source fidelity; experiments across multiple corpora and model architectures show gains in instruction diversity, difficulty, and downstream performance.
+        Adds <strong>iterative re-synthesis</strong> to improve source fidelity; experiments across diverse settings show consistent gains in instruction diversity, difficulty, and downstream performance.
 
   - id: thinking-with-video
     title: "Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm"
