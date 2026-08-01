@@ -26,8 +26,10 @@
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="reinforcement-learning">Reinforcement Learning</button></li>
     </ul>
-    <p class="paper-authors" id="paper-authors-aicanlearn"><span class="paper-authors__muted">Jingqi Tong<sup>*</sup>, </span><strong>Mingzhe Li</strong><sup>*</sup><span class="paper-authors__muted">, Hangcheng Li<sup>*</sup>, Yongzhuo Yang, Yurong Mou, Weijie Ma, Zhiheng Xi, Hongji Chen, Xiaoran Liu, Qinyuan Cheng, Ming Zhang, Qiguang Chen, Weifeng Ge, Qipeng Guo, Tianlei Ying, Tianxiang Sun, Yining Zheng, Xinchi Chen, Jun Zhao, Ning Ding, Xuanjing Huang, Yugang Jiang, Xipeng Qiu</span>.</p>
-    <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-aicanlearn" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true">⌄</span></button>
+    <div class="paper-authors-wrap">
+      <p class="paper-authors" id="paper-authors-aicanlearn"><span class="paper-authors__muted">Jingqi Tong<sup>*</sup>, </span><strong>Mingzhe Li</strong><sup>*</sup><span class="paper-authors__muted">, Hangcheng Li<sup>*</sup>, Yongzhuo Yang, Yurong Mou, Weijie Ma, Zhiheng Xi, Hongji Chen, Xiaoran Liu, Qinyuan Cheng, Ming Zhang, Qiguang Chen, Weifeng Ge, Qipeng Guo, Tianlei Ying, Tianxiang Sun, Yining Zheng, Xinchi Chen, Jun Zhao, Ning Ding, Xuanjing Huang, Yugang Jiang, Xipeng Qiu</span>.</p>
+      <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-aicanlearn" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
+    </div>
     <div class="paper-resources">
       <a href="https://huggingface.co/papers/2603.14473"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20%231%20paper%20of%20the%20month-yellow" alt="HuggingFace #1 paper of the month" loading="lazy" decoding="async"></a>
       <a href="https://github.com/tongjingqi/AI-Can-Learn-Scientific-Taste"><img src="https://img.shields.io/github/stars/tongjingqi/AI-Can-Learn-Scientific-Taste?style=social&label=Code+Stars" alt="Code Stars" loading="lazy" decoding="async"></a>
@@ -51,8 +53,10 @@
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="data-synthesis">Data Synthesis</button></li>
     </ul>
-    <p class="paper-authors" id="paper-authors-self-foveate"><strong>Mingzhe Li</strong><sup>†</sup><span class="paper-authors__muted">, Xin Lu, Yanyan Zhao</span>.</p>
-    <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-self-foveate" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true">⌄</span></button>
+    <div class="paper-authors-wrap">
+      <p class="paper-authors" id="paper-authors-self-foveate"><strong>Mingzhe Li</strong><sup>†</sup><span class="paper-authors__muted">, Xin Lu, Yanyan Zhao</span>.</p>
+      <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-self-foveate" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
+    </div>
     <div class="paper-resources">
       <a href="https://github.com/Mubuky/self-foveate"><img src="https://img.shields.io/github/stars/Mubuky/self-foveate?style=social&label=Code+Stars" alt="Code Stars" loading="lazy" decoding="async"></a>
     </div>
@@ -76,8 +80,10 @@
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="multimodal">Multimodal</button></li>
     </ul>
-    <p class="paper-authors" id="paper-authors-thinking-video"><span class="paper-authors__muted">Jingqi Tong<sup>*</sup>, Yurong Mou<sup>*</sup>, Hangcheng Li<sup>*</sup>, </span><strong>Mingzhe Li</strong><sup>*</sup><span class="paper-authors__muted">, Yongzhuo Yang<sup>*</sup>, Ming Zhang, Qiguang Chen, Tianyi Liang, Xiaomeng Hu, Yining Zheng, Xinchi Chen, Jun Zhao, Xuanjing Huang, Xipeng Qiu</span>.</p>
-    <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-thinking-video" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true">⌄</span></button>
+    <div class="paper-authors-wrap">
+      <p class="paper-authors" id="paper-authors-thinking-video"><span class="paper-authors__muted">Jingqi Tong<sup>*</sup>, Yurong Mou<sup>*</sup>, Hangcheng Li<sup>*</sup>, </span><strong>Mingzhe Li</strong><sup>*</sup><span class="paper-authors__muted">, Yongzhuo Yang<sup>*</sup>, Ming Zhang, Qiguang Chen, Tianyi Liang, Xiaomeng Hu, Yining Zheng, Xinchi Chen, Jun Zhao, Xuanjing Huang, Xipeng Qiu</span>.</p>
+      <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-thinking-video" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
+    </div>
     <div class="paper-resources">
       <a href="https://huggingface.co/papers/2511.04570"><img src="https://img.shields.io/badge/%F0%9F%A4%97%201st%20paper%20of%20the%20month-yellow" alt="HuggingFace 1st paper of the month" loading="lazy" decoding="async"></a>
       <a href="https://github.com/tongjingqi/Thinking-with-Video"><img src="https://img.shields.io/github/stars/tongjingqi/Thinking-with-Video?style=social&label=Code+Stars" alt="Code Stars" loading="lazy" decoding="async"></a>
@@ -102,8 +108,10 @@
     <ul class="paper-tags" aria-label="Research topics">
       <li><button class="paper-tag" type="button" data-publication-filter="llm-safety">LLM Safety</button></li>
     </ul>
-    <p class="paper-authors" id="paper-authors-star-s"><span class="paper-authors__muted">Di Wu, Yanyan Zhao, Xin Lu, </span><strong>Mingzhe Li</strong><span class="paper-authors__muted">, Bing Qin</span>.</p>
-    <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-star-s" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true">⌄</span></button>
+    <div class="paper-authors-wrap">
+      <p class="paper-authors" id="paper-authors-star-s"><span class="paper-authors__muted">Di Wu, Yanyan Zhao, Xin Lu, </span><strong>Mingzhe Li</strong><span class="paper-authors__muted">, Bing Qin</span>.</p>
+      <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-star-s" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
+    </div>
     <div class="paper-resources">
       <a href="https://github.com/pikepokenew/STAR_S"><img src="https://img.shields.io/github/stars/pikepokenew/STAR_S?style=social&label=Code+Stars" alt="Code Stars" loading="lazy" decoding="async"></a>
     </div>
