@@ -4,18 +4,18 @@
 
 .news-list {
   display: grid;
-  gap: 0.5rem;
-  margin: 0.65rem 0 0;
+  gap: 0.15rem;
+  margin: 0.4rem 0 0;
 }
 
 .news-item {
   display: grid;
-  grid-template-columns: 5.6rem minmax(0, 1fr);
-  gap: 0.8rem;
+  grid-template-columns: 4.85rem minmax(0, 1fr);
+  gap: 0.55rem;
   align-items: start;
   min-width: 0;
-  padding: 0.55rem 0.65rem;
-  border-radius: 8px;
+  padding: 0.22rem 0.35rem;
+  border-radius: 6px;
   transition: background-color 0.2s ease;
 
   &:hover {
@@ -26,11 +26,11 @@
 .news-date {
   display: inline-flex;
   justify-content: center;
-  min-width: 5.1rem;
-  padding: 0.28rem 0.55rem;
+  min-width: 4.65rem;
+  padding: 0.2rem 0.35rem;
   color: #345f9f;
   font-family: $sans-serif-narrow;
-  font-size: 0.78rem;
+  font-size: 0.73rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
   line-height: 1;
@@ -41,9 +41,9 @@
 
 .news-item__body {
   display: flex;
-  gap: 0.45rem;
+  gap: 0.35rem;
   min-width: 0;
-  line-height: 1.55;
+  line-height: 1.4;
 }
 
 .news-item__icon {
@@ -63,7 +63,7 @@
   display: none;
   align-items: center;
   gap: 0.4rem;
-  margin: 0.65rem 0 0 6.25rem;
+  margin: 0.35rem 0 0 5.4rem;
   padding: 0;
   color: #345f9f;
   font-family: $sans-serif;
@@ -103,14 +103,19 @@
 
 @include breakpoint(max-width $small) {
   .news-item {
-    grid-template-columns: 1fr;
+    grid-template-columns: 4.5rem minmax(0, 1fr);
     gap: 0.4rem;
-    padding-right: 0.2rem;
-    padding-left: 0.2rem;
+    padding-right: 0;
+    padding-left: 0;
+  }
+
+  .news-date {
+    min-width: 4.35rem;
+    font-size: 0.7rem;
   }
 
   .news-toggle {
-    margin-left: 0.2rem;
+    margin-left: 4.9rem;
   }
 }
 
