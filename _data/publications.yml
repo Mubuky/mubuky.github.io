@@ -1,0 +1,165 @@
+topics:
+  reinforcement-learning: Reinforcement Learning
+  data-synthesis: Data Synthesis
+  multimodal: Multimodal
+  llm-safety: LLM Safety
+
+papers:
+  - id: ai-can-learn
+    title: AI Can Learn Scientific Taste
+    url: "https://arxiv.org/abs/2603.14473"
+    badge: arXiv 2026
+    leading: true
+    image:
+      src: images/paper/arxiv_aicanlearn.webp
+      alt: AI Can Learn Scientific Taste
+      width: 1920
+      height: 1049
+    tags:
+      - reinforcement-learning
+    authors:
+      - name: Jingqi Tong
+        marker: "*"
+      - name: Mingzhe Li
+        marker: "*"
+        self: true
+      - name: Hangcheng Li
+        marker: "*"
+      - name: Yongzhuo Yang
+      - name: Yurong Mou
+      - name: Weijie Ma
+      - name: Zhiheng Xi
+      - name: Hongji Chen
+      - name: Xiaoran Liu
+      - name: Qinyuan Cheng
+      - name: Ming Zhang
+      - name: Qiguang Chen
+      - name: Weifeng Ge
+      - name: Qipeng Guo
+      - name: Tianlei Ying
+      - name: Tianxiang Sun
+      - name: Yining Zheng
+      - name: Xinchi Chen
+      - name: Jun Zhao
+      - name: Ning Ding
+      - name: Xuanjing Huang
+      - name: Yugang Jiang
+      - name: Xipeng Qiu
+    resources:
+      - href: "https://huggingface.co/papers/2603.14473"
+        image: "https://img.shields.io/badge/%F0%9F%A4%97%20%231%20paper%20of%20the%20month-yellow"
+        alt: "HuggingFace #1 paper of the month"
+      - href: "https://github.com/tongjingqi/AI-Can-Learn-Scientific-Taste"
+        image: "https://img.shields.io/github/stars/tongjingqi/AI-Can-Learn-Scientific-Taste?style=social&label=Code+Stars"
+        alt: Code Stars
+    highlights:
+      - >-
+        Introduces <strong>Reinforcement Learning from Community Feedback (RLCF)</strong>, leveraging large-scale citation data as training signals for scientific evaluation.
+      - >-
+        Develops <strong>Scientific Judge</strong> (trained on 700K paper pairs) and <strong>Scientific Thinker</strong> for generating high-impact research proposals.
+
+  - id: self-foveate
+    title: "Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation"
+    url: "https://arxiv.org/abs/2507.23440"
+    badge: ACL (Findings) 2025
+    image:
+      src: images/paper/acl25_self-foveate.webp
+      alt: Self-Foveate
+      width: 1920
+      height: 1049
+    tags:
+      - data-synthesis
+    authors:
+      - name: Mingzhe Li
+        marker: "†"
+        self: true
+      - name: Xin Lu
+      - name: Yanyan Zhao
+    resources:
+      - href: "https://github.com/Mubuky/self-foveate"
+        image: "https://img.shields.io/github/stars/Mubuky/self-foveate?style=social&label=Code+Stars"
+        alt: Code Stars
+    highlights:
+      - >-
+        Proposes an automated <strong>LLM-driven framework</strong> named Self-Foveate for instruction synthesis from unsupervised text.
+      - >-
+        Introduces a <strong>“Micro-Scatter-Macro” multi-level foveation</strong> methodology guiding LLMs to extract fine-grained and diverse information.
+      - >-
+        Demonstrates <strong>superior performance</strong> across multiple unsupervised corpora and model architectures.
+
+  - id: thinking-with-video
+    title: "Thinking with Video: Video Generation as a Promising Multimodal Reasoning Paradigm"
+    url: "https://arxiv.org/abs/2511.04570"
+    badge: CVPR 2026
+    image:
+      src: images/paper/arxiv_thinkingwithvideo.webp
+      alt: Thinking with Video
+      width: 1920
+      height: 1049
+    tags:
+      - multimodal
+    authors:
+      - name: Jingqi Tong
+        marker: "*"
+      - name: Yurong Mou
+        marker: "*"
+      - name: Hangcheng Li
+        marker: "*"
+      - name: Mingzhe Li
+        marker: "*"
+        self: true
+      - name: Yongzhuo Yang
+        marker: "*"
+      - name: Ming Zhang
+      - name: Qiguang Chen
+      - name: Tianyi Liang
+      - name: Xiaomeng Hu
+      - name: Yining Zheng
+      - name: Xinchi Chen
+      - name: Jun Zhao
+      - name: Xuanjing Huang
+      - name: Xipeng Qiu
+    resources:
+      - href: "https://huggingface.co/papers/2511.04570"
+        image: "https://img.shields.io/badge/%F0%9F%A4%97%201st%20paper%20of%20the%20month-yellow"
+        alt: HuggingFace 1st paper of the month
+      - href: "https://github.com/tongjingqi/Thinking-with-Video"
+        image: "https://img.shields.io/github/stars/tongjingqi/Thinking-with-Video?style=social&label=Code+Stars"
+        alt: Code Stars
+    highlights:
+      - >-
+        Introduces <strong>“Thinking with Video”</strong>, a new paradigm unifying visual and textual reasoning through video generation models.
+      - >-
+        Develops <strong>VideoThinkBench</strong>, a reasoning benchmark for video generation models covering both vision-centric and text-centric tasks.
+      - >-
+        Demonstrates that Sora-2 <strong>surpasses SOTA VLMs</strong> on several tasks.
+
+  - id: star-s
+    title: "STAR-S: Improving Safety Alignment through Self-Taught Reasoning on Safety Rules"
+    url: "https://arxiv.org/abs/2601.03537"
+    badge: arXiv 2026
+    image:
+      src: images/paper/arxiv_star-s.webp
+      alt: STAR-S
+      width: 1920
+      height: 1049
+    tags:
+      - llm-safety
+    authors:
+      - name: Di Wu
+      - name: Yanyan Zhao
+      - name: Xin Lu
+      - name: Mingzhe Li
+        self: true
+      - name: Bing Qin
+    resources:
+      - href: "https://github.com/pikepokenew/STAR_S"
+        image: "https://img.shields.io/github/stars/pikepokenew/STAR_S?style=social&label=Code+Stars"
+        alt: Code Stars
+    highlights:
+      - >-
+        Proposes <strong>STAR-S</strong> (Self-TAught Reasoning based on Safety rules), a framework that integrates safety rule reasoning learning into a self-taught loop.
+      - >-
+        Introduces a <strong>synergistic cycle</strong> where models reason and reflect on safety rules, then use fine-tuning to enhance safety reasoning capabilities.
+      - >-
+        Demonstrates <strong>superior defense against jailbreak attacks</strong> compared to baseline models through iterative improvement of safety rule understanding.
