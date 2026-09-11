@@ -14,7 +14,7 @@
   <div class="paper-box-text">
     <h3 class="paper-title"><a href="{{ paper.url }}">{{ paper.title }}</a></h3>
     <div class="paper-authors-wrap">
-      <p class="paper-authors" id="paper-authors-{{ paper.id }}">{% for author in paper.authors %}<span{% unless author.self %} class="paper-authors__muted"{% endunless %}>{% if author.self %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% if author.marker %}<sup>{{ author.marker }}</sup>{% endif %}{% unless forloop.last %}, {% else %}.{% endunless %}</span>{% endfor %}</p>
+      <p class="paper-authors" id="paper-authors-{{ paper.id }}">{% for author in paper.authors %}<span class="{% if author.self %}paper-authors__self{% else %}paper-authors__muted{% endif %}">{% if author.self %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% if author.marker %}<sup>{{ author.marker }}</sup>{% endif %}{% unless forloop.last %}, {% else %}.{% endunless %}</span>{% endfor %}</p>
       <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-{{ paper.id }}" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
     </div>
     <div class="paper-resources">

@@ -8,6 +8,10 @@
 # Site Settings
 title                    : "Mingzhe Li / Mubuky"
 description              : "Ph.D. student @ FDU × SII"
+url                      : "https://www.mubuky.com"
+baseurl                  : ""
+seo_description          : "Mingzhe Li (李明哲), Ph.D. student at Fudan University and Shanghai Innovation Institute, researching reinforcement learning, self-evolving agents, and synthetic data generation."
+og_image                 : "/images/mingzheli_lightgrey.png"
 repository               : "mubuky/mubuky.github.io"
 google_scholar_stats_use_cdn : true
 google_analytics_id      : "G-RQJ6X74DZL"
@@ -19,8 +23,9 @@ google_analytics_id      : "G-RQJ6X74DZL"
 # Site Author
 author:
   name             : "Mingzhe Li / 李明哲"
-  avatar           : "images/mingzheli_lightgrey.png"
-  bio              : "Focusing on Reinforcement Learning, Self-Evolving Agents and Innovators."
+  avatar           : "images/mingzheli_lightgrey-400.webp"
+  avatar_small     : "images/mingzheli_lightgrey-160.webp"
+  bio              : "Focusing on Reinforcement Learning, Self-Evolving Agents and Synthetic Data Generation."
   location         : "Shanghai, China"
   employer         : 
   pubmed           : 
@@ -81,10 +86,12 @@ exclude:
   - log
   - node_modules
   - package.json
+  - scripts
   - tmp
   - vendor
   - google_scholar_crawler
   - github_myprofile_updater
+  - .claude
 keep_files:
   - .git
   - .svn

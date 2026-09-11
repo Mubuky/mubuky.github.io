@@ -8,12 +8,12 @@ redirect_from:
   - /about.html
 ---
 
-{% include_relative includes/intro.md %}
+{% include content/intro.md %}
 
-{% include_relative includes/news.md %}
+{% include content/news.md %}
 
-{% include_relative includes/pub.md %}
+{% include content/pub.md %}
 
-{% include_relative includes/honor.md %}
+{% include content/honor.md %}
 
-{% include_relative includes/others.md %}
+{% include content/others.md %}

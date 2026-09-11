@@ -264,10 +264,19 @@
   font-size: 1.75em;
   display: block;
   a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     color: inherit;
     text-decoration: none;
     &:hover {
       text-decoration: underline;
+    }
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 2px;
     }
   }
   @include breakpoint($large) {

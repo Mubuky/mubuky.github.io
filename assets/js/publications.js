@@ -4,6 +4,7 @@
   const cards = Array.from(document.querySelectorAll(".paper-box[data-paper-tags]"));
   const filterButtons = Array.from(document.querySelectorAll("[data-publication-filter]"));
   const authorBlocks = Array.from(document.querySelectorAll(".paper-authors"));
+  const narrowScreen = window.matchMedia("(max-width: 767px)");
 
   if (!cards.length) return;
 
@@ -47,7 +48,7 @@
 
   function updateAuthorBlock(authors) {
     const toggle = document.querySelector(`[aria-controls="${authors.id}"]`);
-    if (!toggle) return;
+    if (!toggle || authors.closest(".paper-box").hidden) return;
 
     const wrap = authors.closest(".paper-authors-wrap");
     const label = toggle.querySelector(".paper-authors-toggle__label");
@@ -55,6 +56,7 @@
     wrap.classList.remove("has-author-toggle");
     authors.classList.remove("is-collapsible", "is-expanded");
     authors.style.removeProperty("--paper-authors-expanded-height");
+    authors.style.removeProperty("--paper-authors-collapsed-height");
     const lineHeight = Number.parseFloat(window.getComputedStyle(authors).lineHeight);
     const overflows = authors.scrollHeight > lineHeight + 1;
 
@@ -69,6 +71,22 @@
     authors.classList.add("is-collapsible");
     authors.classList.toggle("is-expanded", expanded);
     const contentHeight = authors.scrollHeight;
+    // Keep the original author order and reveal enough lines for the owner on phones.
+    // The desktop one-line disclosure remains unchanged.
+    const self = authors.querySelector(".paper-authors__self");
+    if (narrowScreen.matches && self) {
+      const selfBottom = self.getBoundingClientRect().bottom - authors.getBoundingClientRect().top;
+      const collapsedHeight = Math.ceil(selfBottom / lineHeight) * lineHeight;
+      if (collapsedHeight >= contentHeight - 1) {
+        wrap.classList.remove("has-author-toggle");
+        authors.classList.remove("is-collapsible", "is-expanded");
+        toggle.setAttribute("aria-expanded", "false");
+        if (label) label.textContent = "Show all authors";
+        toggle.hidden = true;
+        return;
+      }
+      authors.style.setProperty("--paper-authors-collapsed-height", `${collapsedHeight}px`);
+    }
     authors.style.setProperty("--paper-authors-expanded-height", `${contentHeight}px`);
     if (label) label.textContent = expanded ? "Hide authors" : "Show all authors";
     toggle.hidden = false;

@@ -215,7 +215,7 @@
 }
 
 .js .paper-authors.is-collapsible:not(.is-expanded) {
-  max-height: 1.55em;
+  max-height: var(--paper-authors-collapsed-height, 1.55em);
 }
 
 .js .paper-authors.is-collapsible.is-expanded {
@@ -245,6 +245,17 @@
 
 .paper-authors__muted {
   opacity: 0.64;
+}
+
+@media (max-width: 767px) {
+  .paper-authors__self {
+    white-space: nowrap;
+  }
+
+  // The disclosure button signals more authors without covering the owner's name.
+  .js .paper-authors.is-collapsible::after {
+    display: none;
+  }
 }
 
 .paper-authors-toggle {
