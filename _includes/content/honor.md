@@ -1,6 +1,5 @@
-<span class='anchor' id='-awards'></span>
+## Honors and Awards {#awards}
 
-# Honors and Awards
 - ***2026.06***: Outstanding Graduate of Heilongjiang Province.
 - ***2026.06***: Outstanding Graduate of Harbin Institute of Technology.
 - ***2026.06***: Outstanding Undergraduate Thesis of Harbin Institute of Technology (Top 100 Outstanding Theses).

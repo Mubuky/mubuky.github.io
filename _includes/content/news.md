@@ -1,6 +1,4 @@
-<span class='anchor' id='-news'></span>
-
-# News
+## News {#news}
 
 <div class="news-list" id="news-list">
 {% for item in site.data.news %}

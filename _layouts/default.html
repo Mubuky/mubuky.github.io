@@ -1,5 +1,4 @@
 ---
-layout: compress
 ---
 
 <!doctype html>
@@ -10,21 +9,21 @@ layout: compress
   </head>
 
   <body>
+    <a class="screen-reader-shortcut" href="#main-content">Skip to main content</a>
 
-    {% include browser-upgrade.html %}
     {% include masthead.html %}
 
-    <div id="main" role="main">
+    <div id="main">
       {% include sidebar.html %}
-    
-      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
-        {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
+
+      <main id="main-content" class="page" itemscope itemtype="https://schema.org/ProfilePage">
+        {% if page.title and page.title != "" %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
         <div class="page__inner-wrap">
-          <section class="page__content" itemprop="text">
+          <div class="page__content" itemprop="text">
             {{ content }}
-          </section>
+          </div>
         </div>
-      </article>
+      </main>
     </div>
 
     {% include site-footer.html %}

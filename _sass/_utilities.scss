@@ -51,13 +51,16 @@ body:hover .visually-hidden button {
   height: auto !important;
   width: auto !important;
   display: block;
-  font-size: 1em;
-  font-weight: bold;
-  padding: 15px 23px 14px;
-  background: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 0.75rem 1.25rem;
+  color: var(--text-primary);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
   z-index: 100000;
   text-decoration: none;
-  box-shadow: 0 0 2px 2px rgba(0,0,0,.6);
+  box-shadow: var(--shadow-popover);
 }
 
 
@@ -290,56 +293,52 @@ body:hover .visually-hidden button {
    ========================================================================== */
 
 .navicon {
+  display: block;
   position: relative;
-  width: $navicon-width;
-  height: $navicon-height;
+  width: 20px;
+  height: 2.5px;
   background: #fff;
   margin: auto;
-  -webkit-transition: 0.3s;
-  transition: 0.3s;
+  border-radius: 2px;
+  transition: 0.25s;
 
   &:before,
   &:after {
     content: "";
     position: absolute;
     left: 0;
-    width: $navicon-width;
-    height: $navicon-height;
+    width: 20px;
+    height: 2.5px;
     background: #fff;
-    -webkit-transition: 0.3s;
-    transition: 0.3s;
+    border-radius: 2px;
+    transition: 0.25s;
   }
 
   &:before {
-    top: (-2 * $navicon-height);
+    top: -6px;
   }
 
   &:after {
-    bottom: (-2 * $navicon-height);
+    bottom: -6px;
   }
 }
 
 .close .navicon {
-  /* hide the middle line*/
   background: transparent;
 
-  /* overlay the lines by setting both their top values to 0*/
-  &:before, &:after{
-    -webkit-transform-origin: 50% 50%;
-        -ms-transform-origin: 50% 50%;
-            transform-origin: 50% 50%;
+  &:before,
+  &:after {
+    transform-origin: 50% 50%;
     top: 0;
-    width: $navicon-width;
+    width: 20px;
   }
 
-  /* rotate the lines to form the x shape*/
-  &:before{
-    -webkit-transform: rotate3d(0,0,1,45deg);
-            transform: rotate3d(0,0,1,45deg);
+  &:before {
+    transform: rotate3d(0, 0, 1, 45deg);
   }
-  &:after{
-    -webkit-transform: rotate3d(0,0,1,-45deg);
-            transform: rotate3d(0,0,1,-45deg);
+
+  &:after {
+    transform: rotate3d(0, 0, 1, -45deg);
   }
 }
 

@@ -7,15 +7,18 @@
 html {
   /* apply a natural box layout model to all elements */
   box-sizing: border-box;
-  background-color: $background-color;
-  font-size: 15px;
-
-  // @include breakpoint($medium) {
-  //   font-size: 18px;
-  // }
+  background-color: var(--bg-page);
+  font-size: 16px;
+  scroll-behavior: smooth;
 
   -webkit-text-size-adjust: 100%;
   -ms-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 /* Remove margin */
@@ -67,7 +70,7 @@ audio:not([controls]) {
 }
 
 a {
-  color: $link-color;
+  color: var(--link-color);
 }
 
 /* Apply focus state */

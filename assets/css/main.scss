@@ -12,6 +12,7 @@
 
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
+@import "theme";
 @import "mixins";
 @import "vendor/susy/susy";
 
@@ -25,7 +26,6 @@
 @import "notices";
 @import "masthead";
 @import "navigation";
-@import "footer";
 @import "site-footer";
 @import "syntax";
 
@@ -40,33 +40,47 @@
 @import "vendor/font-awesome/fontawesome";
 @import "vendor/font-awesome/solid";
 @import "vendor/font-awesome/brands";
-@import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
-$scroll_offset : 2em;
-h1:before, .anchor:before { 
-    content: ''; 
-    display: block; 
-    position: relative; 
-    width: 0; 
-    height: $scroll_offset; 
-    margin-top: -$scroll_offset;
-}
-
-/* 链接悬停变橙色效果 (inspired by codegoat24) */
+/* Smooth link color transition without overriding dark-surface CTAs */
 a {
-    transition: color 0.3s ease-in-out;
+  transition: color 0.2s ease-in-out;
 }
 
-a:hover, a:focus {
-    color: #f09228 !important;
+.page__content a:hover,
+.page__content a:focus-visible,
+.author__urls a:hover,
+.author__urls a:focus-visible,
+.author__urls_sm a:hover,
+.author__urls_sm a:focus-visible {
+  color: var(--link-hover);
 }
 
-/* 标题蓝色样式 (inspired by ZrrSkywalker) */
-h1, h2 {
-    color: rgb(82, 123, 189) !important;
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
 }
 
-h1 {
-    border-bottom-color: rgb(82, 123, 189) !important;
+/* Section heading accent */
+.page__content h1,
+.page__content h2 {
+  color: var(--heading-color);
+  scroll-margin-top: 4.75rem;
+}
+
+.page__content h2 {
+  border-bottom-color: var(--heading-border);
+}
+
+/* Dark-mode social icon contrast */
+.social-icons .fa,
+.social-icons .fas {
+  color: var(--icon-default);
+}
+
+.social-icons .fa-github,
+.social-icons .fa-github-alt,
+.social-icons .fa-github-square {
+  color: var(--icon-github);
 }

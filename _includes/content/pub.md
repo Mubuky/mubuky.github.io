@@ -1,8 +1,6 @@
 {% assign publication_data = site.data.publications %}
 
-<span class="anchor" id="-publications"></span>
-
-# Publications
+## Publications {#publications}
 
 <p class="publication-legend"><span><sup>*</sup> Equal contribution &nbsp;&nbsp; <sup>†</sup> Project lead</span> <span>The leading papers are <mark>highlighted</mark>.</span></p>
 

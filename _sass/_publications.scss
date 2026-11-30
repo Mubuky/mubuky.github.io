@@ -7,13 +7,14 @@
   flex-wrap: wrap;
   gap: 0.35rem 1rem;
   margin: 0 0 0.85rem;
-  color: $gray;
-  font-size: $type-size-6;
+  color: var(--text-muted);
+  font-size: 0.9rem;
 
   mark {
-    padding: 0.05em 0.2em;
-    color: inherit;
-    background: #fffee0;
+    padding: 0.08em 0.3em;
+    border-radius: 4px;
+    color: var(--mark-color);
+    background: var(--mark-bg);
   }
 }
 
@@ -31,12 +32,12 @@
 .publication-filter__button,
 .paper-tag {
   appearance: none;
-  border: 1px solid rgba(82, 123, 189, 0.28);
+  border: 1px solid var(--accent-border);
   border-radius: 999px;
-  background: rgba(82, 123, 189, 0.07);
-  color: #345b96;
+  background: var(--accent-soft);
+  color: var(--accent);
   font-family: $sans-serif;
-  font-weight: 700;
+  font-weight: 600;
   line-height: 1;
   cursor: pointer;
   transition: background 0.2s ease, border-color 0.2s ease,
@@ -47,53 +48,52 @@
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  min-height: 2.2rem;
-  padding: 0.55rem 0.85rem;
-  font-size: 0.9rem;
+  min-height: 2.15rem;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.86rem;
 }
 
 .publication-filter__button:hover,
 .publication-filter__button:focus-visible,
 .paper-tag:hover,
 .paper-tag:focus-visible {
-  border-color: rgba(82, 123, 189, 0.62);
-  background: rgba(82, 123, 189, 0.13);
-  color: #224b8d;
-  outline: none;
+  border-color: var(--accent-border-strong);
+  background: var(--accent-soft-hover);
+  color: var(--accent-hover);
   transform: translateY(-1px);
 }
 
 .publication-filter__button.is-active {
-  border-color: #345f9f;
-  background: #345f9f;
+  border-color: var(--accent);
+  background: var(--accent);
   color: #fff;
-  box-shadow: 0 4px 12px rgba(52, 95, 159, 0.2);
+  box-shadow: 0 4px 12px rgba(52, 95, 159, 0.22);
 }
 
 .paper-tag.is-active {
-  border-color: rgba(82, 123, 189, 0.52);
-  background: rgba(82, 123, 189, 0.16);
-  color: #224b8d;
+  border-color: var(--accent-border-strong);
+  background: var(--accent-soft-hover);
+  color: var(--accent-hover);
 }
 
 .publication-filter__count {
   display: inline-grid;
-  min-width: 1.4rem;
-  height: 1.4rem;
+  min-width: 1.35rem;
+  height: 1.35rem;
   padding: 0 0.25rem;
   place-items: center;
   border-radius: 999px;
-  background: rgba(82, 123, 189, 0.13);
-  font-size: 0.75rem;
+  background: var(--accent-soft-hover);
+  font-size: 0.74rem;
   font-variant-numeric: tabular-nums;
 }
 
 .publication-filter__button.is-active .publication-filter__count {
-  background: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.22);
 }
 
 .paper-box {
-  --paper-card-background: #fff;
+  --paper-card-background: var(--paper-bg);
 
   display: flex;
   align-items: flex-start;
@@ -101,18 +101,18 @@
   flex-wrap: wrap;
   gap: 1.1rem;
   min-width: 0;
-  margin: 0 0 1rem;
-  padding: 1rem;
-  border: 1px solid rgba(82, 123, 189, 0.16);
+  margin: 0 0 1.05rem;
+  padding: 1.05rem;
+  border: 1px solid var(--paper-border);
   border-radius: 10px;
   background: var(--paper-card-background);
-  box-shadow: 0 3px 16px rgba(34, 75, 141, 0.05);
+  box-shadow: var(--paper-shadow);
   transition: border-color 0.2s ease, box-shadow 0.2s ease,
               transform 0.2s ease;
 
   &:hover {
-    border-color: rgba(82, 123, 189, 0.34);
-    box-shadow: 0 8px 24px rgba(34, 75, 141, 0.1);
+    border-color: var(--paper-border-hover);
+    box-shadow: var(--paper-shadow-hover);
     transform: translateY(-1px);
   }
 
@@ -122,14 +122,14 @@
 }
 
 .paper-box--leading {
-  --paper-card-background: #fffee0;
+  --paper-card-background: var(--paper-leading-bg);
 
-  border-color: rgba(196, 156, 32, 0.32);
-  box-shadow: 0 4px 18px rgba(152, 116, 9, 0.09);
+  border-color: var(--paper-leading-border);
+  box-shadow: var(--paper-leading-shadow);
 
   &:hover {
-    border-color: rgba(196, 156, 32, 0.52);
-    box-shadow: 0 8px 24px rgba(152, 116, 9, 0.14);
+    border-color: var(--paper-leading-border-hover);
+    box-shadow: var(--paper-leading-shadow-hover);
   }
 }
 
@@ -153,7 +153,7 @@
     height: auto;
     max-width: 400px;
     border-radius: 7px;
-    box-shadow: 0 4px 14px rgba(22, 37, 63, 0.14);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.16);
     object-fit: cover;
   }
 }
@@ -166,8 +166,9 @@
 }
 
 .paper-title {
-  margin: 0 0 0.55rem;
-  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  font-size: 1.04rem;
+  font-weight: 700;
   line-height: 1.42;
 
   a {
@@ -185,14 +186,14 @@
 }
 
 .paper-tag {
-  min-height: 1.75rem;
-  padding: 0.35rem 0.65rem;
-  font-size: 0.76rem;
+  min-height: 1.7rem;
+  padding: 0.32rem 0.62rem;
+  font-size: 0.74rem;
 }
 
 .paper-authors-wrap {
   min-width: 0;
-  margin: 0 0 0.2rem;
+  margin: 0 0 0.25rem;
 }
 
 .paper-authors-wrap.has-author-toggle {
@@ -206,6 +207,7 @@
   position: relative;
   min-width: 0;
   margin: 0;
+  font-size: 0.9rem;
   line-height: 1.55;
 }
 
@@ -244,7 +246,7 @@
 }
 
 .paper-authors__muted {
-  opacity: 0.64;
+  opacity: 0.68;
 }
 
 @media (max-width: 767px) {
@@ -252,7 +254,6 @@
     white-space: nowrap;
   }
 
-  // The disclosure button signals more authors without covering the owner's name.
   .js .paper-authors.is-collapsible::after {
     display: none;
   }
@@ -268,10 +269,11 @@
   margin: 0;
   padding: 0;
   border: 0;
+  border-radius: 4px;
   background: transparent;
-  color: #345f9f;
+  color: var(--accent);
   font-family: $sans-serif;
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
   line-height: 1.55;
   white-space: nowrap;
@@ -279,8 +281,7 @@
 
   &:hover,
   &:focus-visible {
-    color: #f09228;
-    outline: none;
+    color: var(--link-hover);
   }
 }
 
@@ -307,7 +308,7 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.35rem;
-  margin: 0.15rem 0 0.65rem;
+  margin: 0.2rem 0 0.65rem;
 
   img {
     display: block;
@@ -319,9 +320,16 @@
 .paper-highlights {
   margin: 0.35rem 0 0;
   padding-left: 1.2rem;
+  color: var(--text-secondary);
 
   li {
-    margin-bottom: 0.2rem;
+    margin-bottom: 0.25rem;
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+
+  strong {
+    color: var(--text-primary);
   }
 }
 
@@ -329,13 +337,13 @@
   position: absolute;
   top: 0.55rem;
   left: -0.45rem;
-  padding: 0.25rem 0.75rem;
+  padding: 0.25rem 0.72rem;
   border-radius: 0 4px 4px 0;
-  background-color: #345f9f;
-  color: #fff;
-  font-size: 0.78rem;
+  background-color: var(--badge-bg);
+  color: var(--badge-color);
+  font-size: 0.76rem;
   font-weight: 700;
-  box-shadow: 0 3px 8px rgba(22, 37, 63, 0.18);
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.24);
 }
 
 @include breakpoint($medium) {

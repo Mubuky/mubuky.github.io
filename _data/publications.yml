@@ -13,8 +13,8 @@ papers:
     image:
       src: images/paper/arxiv_aicanlearn.webp
       alt: AI Can Learn Scientific Taste
-      width: 1920
-      height: 1049
+      width: 960
+      height: 525
     tags:
       - reinforcement-learning
     authors:
@@ -65,8 +65,8 @@ papers:
     image:
       src: images/paper/acl25_self-foveate.webp
       alt: Self-Foveate
-      width: 1920
-      height: 1049
+      width: 960
+      height: 525
     tags:
       - data-synthesis
     authors:
@@ -92,8 +92,8 @@ papers:
     image:
       src: images/paper/arxiv_thinkingwithvideo.webp
       alt: Thinking with Video
-      width: 1920
-      height: 1049
+      width: 960
+      height: 525
     tags:
       - multimodal
     authors:
@@ -119,8 +119,8 @@ papers:
       - name: Xipeng Qiu
     resources:
       - href: "https://huggingface.co/papers/2511.04570"
-        image: "https://img.shields.io/badge/%F0%9F%A4%97%201st%20paper%20of%20the%20month-yellow"
-        alt: HuggingFace 1st paper of the month
+        image: "https://img.shields.io/badge/%F0%9F%A4%97%20%231%20paper%20of%20the%20month-yellow"
+        alt: "HuggingFace #1 paper of the month"
       - href: "https://github.com/tongjingqi/Thinking-with-Video"
         image: "https://img.shields.io/github/stars/tongjingqi/Thinking-with-Video?style=social&label=Code+Stars"
         alt: Code Stars
@@ -137,8 +137,8 @@ papers:
     image:
       src: images/paper/arxiv_star-s.webp
       alt: STAR-S
-      width: 1920
-      height: 1049
+      width: 960
+      height: 525
     tags:
       - llm-safety
     authors:

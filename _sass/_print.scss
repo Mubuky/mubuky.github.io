@@ -2,17 +2,57 @@
    PRINT STYLES
    ========================================================================== */
 
-/*
-   Hide the following elements on print
-   ========================================================================== */
-
 @media print {
+  :root,
+  :root[data-theme="dark"] {
+    --bg-page: #ffffff;
+    --bg-surface: #ffffff;
+    --bg-subtle: #ffffff;
+    --text-primary: #000000;
+    --text-secondary: #222222;
+    --text-muted: #444444;
+    --border-color: #cccccc;
+    --heading-color: #1f4e8c;
+    --paper-bg: #ffffff;
+    --paper-leading-bg: #ffffff;
+  }
+
   .masthead,
+  .theme-toggle,
   .toc,
   .page__share,
   .page__related,
   .ads,
+  .publication-filter,
+  .news-actions,
+  .paper-authors-toggle,
   .page__footer {
-    display: none;
+    display: none !important;
+  }
+
+  .news-list,
+  .js .news-list.is-animated {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .js .news-list .news-item {
+    display: grid !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .js .paper-authors.is-collapsible {
+    max-height: none !important;
+    overflow: visible !important;
+
+    &::after {
+      display: none !important;
+    }
+  }
+
+  .paper-box {
+    break-inside: avoid;
+    box-shadow: none !important;
   }
 }

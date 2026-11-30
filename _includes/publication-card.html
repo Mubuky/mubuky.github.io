@@ -3,7 +3,7 @@
   <div class="paper-box-image">
     <div>
       <div class="badge">{{ paper.badge }}</div>
-      <a href="{{ paper.url }}"><img src="{{ paper.image.src | relative_url }}" alt="{{ paper.image.alt | escape }}" width="{{ paper.image.width }}" height="{{ paper.image.height }}" loading="lazy" decoding="async"></a>
+      <a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer"><img src="{{ paper.image.src | relative_url }}" alt="{{ paper.image.alt | escape }}" width="{{ paper.image.width }}" height="{{ paper.image.height }}" loading="lazy" decoding="async"></a>
     </div>
     <ul class="paper-tags" aria-label="Research topics">
       {% for tag in paper.tags %}
@@ -12,14 +12,14 @@
     </ul>
   </div>
   <div class="paper-box-text">
-    <h3 class="paper-title"><a href="{{ paper.url }}">{{ paper.title }}</a></h3>
+    <h3 class="paper-title"><a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h3>
     <div class="paper-authors-wrap">
       <p class="paper-authors" id="paper-authors-{{ paper.id }}">{% for author in paper.authors %}<span class="{% if author.self %}paper-authors__self{% else %}paper-authors__muted{% endif %}">{% if author.self %}<strong>{{ author.name }}</strong>{% else %}{{ author.name }}{% endif %}{% if author.marker %}<sup>{{ author.marker }}</sup>{% endif %}{% unless forloop.last %}, {% else %}.{% endunless %}</span>{% endfor %}</p>
       <button class="paper-authors-toggle" type="button" aria-controls="paper-authors-{{ paper.id }}" aria-expanded="false" hidden><span class="paper-authors-toggle__label">Show all authors</span><span class="paper-authors-toggle__icon" aria-hidden="true"></span></button>
     </div>
     <div class="paper-resources">
       {% for resource in paper.resources %}
-      <a href="{{ resource.href }}"><img src="{{ resource.image }}" alt="{{ resource.alt | escape }}" loading="lazy" decoding="async"></a>
+      <a href="{{ resource.href }}" target="_blank" rel="noopener noreferrer"><img src="{{ resource.image }}" alt="{{ resource.alt | escape }}" loading="lazy" decoding="async"></a>
       {% endfor %}
     </div>
     <ul class="paper-highlights">
