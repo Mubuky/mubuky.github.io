@@ -10,7 +10,7 @@ title                    : "Mingzhe Li / Mubuky"
 description              : "Ph.D. student @ FDU × SII"
 url                      : "https://www.mubuky.com"
 baseurl                  : ""
-seo_description          : "Mingzhe Li (Mubuky), Ph.D. student jointly at Fudan University and Shanghai Innovation Institute, focusing on Reinforcement Learning, Self-Evolving Agents, and Synthetic Data Generation."
+seo_description          : "Mingzhe Li (Mubuky), Ph.D. student jointly at Fudan University and Shanghai Innovation Institute, focusing on Recursive Self-Improvement (RSI), AI4Research and Agent."
 og_image                 : "/images/og-avatar.jpg"
 repository               : "mubuky/mubuky.github.io"
 google_scholar_stats_use_cdn : true
@@ -25,7 +25,7 @@ author:
   name             : "Mingzhe Li / 李明哲"
   avatar           : "images/mingzheli_lightgrey-400.webp"
   avatar_small     : "images/mingzheli_lightgrey-160.webp"
-  bio              : "Focusing on Reinforcement Learning, Self-Evolving Agents, and Synthetic Data Generation."
+  bio              : "Focusing on Recursive Self-Improvement (RSI), AI4Research and Agent."
   location         : "Shanghai, China"
   employer         : 
   pubmed           : 
