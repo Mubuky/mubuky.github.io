@@ -52,11 +52,9 @@
 .page__content {
   h1,
   h2 {
-    margin-top: 1.75rem;
-    margin-bottom: 0.85rem;
-    padding-bottom: 0.45rem;
-    font-size: 1.45rem;
-    letter-spacing: -0.015em;
+    margin-top: 1em;
+    padding-bottom: 0.5em;
+    font-size: $type-size-3;
     border-bottom: 1px solid var(--border-color);
   }
 
@@ -65,7 +63,7 @@
   }
 
   p, li, dl {
-    font-size: 0.96rem;
+    font-size: 1em;
   }
 
   /* paragraph indents */
